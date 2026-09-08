@@ -1,8 +1,10 @@
 # DIKWP WorkBridge OS
 
-**DIKWP WorkBridge OS** is an open-source, offline-first workforce transition system for the AI era. It helps governments, enterprises, schools, unions, and community organizations convert AI-related job disruption into auditable employment guidance, reskilling plans, development-only personnel assessment, and performance reform.
+Created by Yucong Duan (段玉聪).
 
-The system is designed for China and other jurisdictions that need practical tools for AI-driven labor-market transition. It does **not** make automated hiring, firing, salary, promotion, disciplinary, credit, insurance, or welfare eligibility decisions. It produces explainable, consent-aware, human-review-first transition guidance.
+DIKWP WorkBridge OS is an open-source, offline-first workforce transition system for the AI era. It helps governments, enterprises, schools, unions, and community organizations convert AI-related job disruption into auditable employment guidance, reskilling plans, development-only personnel assessment, and performance reform.
+
+The system is designed for China and other jurisdictions that need practical tools for AI-driven labor-market transition. It does not make automated hiring, firing, salary, promotion, disciplinary, credit, insurance, or welfare eligibility decisions. It produces explainable, consent-aware, human-review-first transition guidance.
 
 ## What it does
 
